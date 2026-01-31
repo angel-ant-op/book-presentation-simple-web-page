@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8">
+    <title>Azizy - Σε Mια Πόλη Πέτρινη</title>
+    <style>
+        body {
+            background-color: slategray;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        p {
+            color: black;
+            background-color: antiquewhite;
+            text-align: justify;
+        }
+
+        div.expand {
+            text-align: justify;
+            border: 2px solid rgb(143, 135, 18);
+            background-color: yellow;
+            width: 250px;
+            height: 20px;
+            overflow: hidden;
+            padding: 5px;
+            margin: 5px;
+            transition: width 180ms, height 0.4s;
+        }
+
+            div.expand::after {
+                content: " ...";
+            }
+
+            div.expand:hover, div.expand:focus {
+                width: 800px;
+                height: 80px;
+            }
+
+                div.expand:hover::after, div.expand:focus::after {
+                    content: attr(data-rest);
+                }
+
+        img {
+            max-width: 35%;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Azizy</h1>
+    <p>
+        A half-morfus who comes from afar. He randomly found Kraspedon.
+        <br>
+        He chooses his words with care, but is also impulsive, with
+        a great interest for anything.
+        <br> He may seem lost in his own fantastical world, but the real world
+        knows him as 'The Unmeasured'
+    </p>
+    <div class="expand" tabindex="2" data-rest="">
+        Song dedicated to his Chapter:
+        <br>
+        <br> Will Wood - Outliers and Hyppocrates: a fun fact about apples
+        <br>(but is it really for him?)
+    </div>
+    <p style="background-color:black; text-align: center;"><img src="Azizy.jpg" title="Aesthetic"></p>
+    <a href="Main Page.html">Return to Main Page>>>>></a>
+</body>
+</html>

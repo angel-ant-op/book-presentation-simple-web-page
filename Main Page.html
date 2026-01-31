@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Σε Μια Πόλη Πέτρινη</title>
+    <style>
+        body {
+            background-color: ghostwhite;
+        }
+
+        h1 {
+            color: black ;
+        }
+
+        h2 {
+            background-color: lightgrey;
+            color: darkslategrey;
+        }
+
+        p {
+            color: black;
+            text-align: center;
+        }
+
+        div.expand {
+            text-align: justify;
+            border: 2px solid rgb(61, 4, 4);
+            background-color: rgb(194, 120, 107);
+            width: 150px;
+            height: 20px;
+            overflow: hidden;
+            padding: 5px;
+            margin: 5px;
+            transition: width 180ms, height 0.4s;
+        }
+
+            div.expand::after {
+                content: " ...";
+            }
+
+            div.expand:hover, div.expand:focus {
+                width: 800px;
+                height: 100px;
+            }
+
+                div.expand:hover::after, div.expand:focus::after {
+                    content: attr(data-rest);
+                }
+
+        img {
+            max-width: 25%;
+            background-color: darkslategrey;
+        }
+
+        ul {
+            background-color: lightslategray;
+        }
+    </style>
+</head>
+<body>
+    <h1>In a city made of stone.</h1>
+    <h2>Where magic and monsters live together, in a never-ending fight of existance</h2>
+    <p>
+        Morfus. Creatures created by nature, monstrous and dangerous,
+        not welcome by humans.
+        <br>Sometimes animal-like, or even distorted and
+        disfigured beings, the morfus can have a human form, if nature herself desires.
+    </p>
+    <p>
+        A great fight of old ages shapes the world between humans and morfus.
+        <br>No morphus belongs with humans.
+        <br>No human dares to challenge a morfus.
+    </p>
+    <p>
+        In this divisioned world, Bernard, a morfus who first learned to walk as a human
+        and later as a monster, is desparate to find an implausible balance.
+    </p>
+    <p>
+        One day, Bernard randomly visits Kraspedon, a city made of stone
+        within the woods. There, two women and a young boy welcome him in their home,
+        shifting his ideal lonely world...
+    </p>
+    <p>
+        ...And bring him closer to the morfus he has stigmatized.
+    </p>
+    <div class="expand" tabindex="2" data-rest="">
+        Kraspedon
+        <br><br>A city made of stone in the heart of the forest.
+        <br>Be careful; if you are a human and want to stay there, make sure to not go near
+        the woods.
+        <br>If you are a morfus then be warry, you don't want to provoke the city of the Academy.
+    </div>
+
+    <h2>Main Cast</h2>
+    <ul>
+        <li><a href="Bernard.html">Bernard</a></li>
+        <li><a href="Spatha.html">Spatha</a></li>
+        <li><a href="Thekla.html">Thekla</a></li>
+        <li><a href="Rex.html">Rex</a></li>
+        <li><a href="Fjoden.html">Fjoden</a></li>
+        <li><a href="Azizy.html">Azizy</a></li>
+        <li><a href="Tone.html">Tone</a></li>
+        <li><a href="Farina.html">Farina</a></li>
+    </ul>
+
+    <h2>Secondary Cast</h2>
+    <ul>
+        <p>
+            Reverie
+            <br>The helper of Kraspedon's doctor, she finds almost everything dull. She
+            would rather read her magazines than treat listening to everyone's problems.
+            <br><br>
+            Cloak
+            <br>A hoodied figure caring a sword and challenging any monster
+            which dares to threaten Kraspedon.
+            <br><br>
+            Dell
+            <br>Kraspedon's cynical doctor, known for his absence. Has very heightened senses
+            and doesn't care much for people's personal problems. Controller of the most difficult
+            magic, the Black magic, also known the Healing magic.
+            <br><br>
+            Vaya
+            <br>The devilish childhood friend of Tone and Farina, a woman who, till this day,
+            still hunts them. Doesn't take 'no' for an answer and will shake the world in order to
+            get what she wants.
+        </p>
+        <p style="text-align:justify; background-color:black; text-align: center;"><img src="cover.PNG" title="Πέτρες και Παπαρούνα, του Σόρογκα"></p>
+        <p style="background-color:dimgray;">A song to capture the story's aesthetic:  <a href="https://www.youtube.com/watch?v=Cy5rhyWrKfo&list=RDCy5rhyWrKfo&start_radio=1">Αλκίνοος Ιωαννίδης - Edgar Allan Poe</a></p>
+
+    </ul>
+</body>
+</html>
